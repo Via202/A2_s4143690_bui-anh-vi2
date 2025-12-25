@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <g id="Layer_2" data-name="Layer 2">
+    <circle cx="500" cy="483" r="376" fill="#000616"/>
+    <path d="M689.76,658.91L265.01,229.03s-88.54,78.28-21.81,188.63c66.73,110.36,213.02,89.83,213.02,89.83l-150.21,152.51,194,172,189.76-173.09Z" fill="#fdfdfd" stroke="#fdfdfd" stroke-miterlimit="10" stroke-width="10"/>
+    <path d="M528.07,448.37l198.9-227.04s55.63,113.75-33.36,202.75c-74.43,74.43-165.54,24.29-165.54,24.29Z" fill="#fdfdfd" stroke="#fdfdfd" stroke-miterlimit="10" stroke-width="10"/>
+  </g>
+  <g id="Layer_3" data-name="Layer 3">
+    <polygon points="497.27 690.21 606.68 587.05 619.19 605.81 506.65 702.72 497.27 690.21" fill="#700e1d" stroke="#700e1d" stroke-miterlimit="10" stroke-width="15"/>
+    <polygon points="497.27 620.67 512.9 608.93 619.19 671.3 606.68 683.96 497.27 620.67" fill="#e11c3a" stroke="#e11c3a" stroke-miterlimit="10" stroke-width="15"/>
+  </g>
+</svg>
